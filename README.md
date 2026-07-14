@@ -1,2 +1,0 @@
-# smoh-website
-rebuilt
